@@ -6,27 +6,24 @@ authors = [
 edition = "2024"
 description = "Language Server Protocol implementation based on Tower"
 license = "MIT OR Apache-2.0"
-homepage = "https://github.com/neocmakelsp/tower-lsp-f"
 repository = "https://github.com/neocmakelsp/tower-lsp-f"
-readme = "README.md"
 categories = ["asynchronous"]
 keywords = ["language-server", "lsp", "tower"]
 exclude = ["FEATURES.md"]
 
 [package]
 name = "tower-lsp-f"
-version = "0.26.0"
+version = "0.26.1"
 authors.workspace = true
 edition.workspace = true
-description = "Language Server Protocol implementation based on Tower"
+description.workspace = true
 license.workspace = true
-homepage.workspace = true
 repository.workspace = true
-documentation = "https://docs.rs/tower-lsp/"
+documentation = "https://docs.rs/tower-lsp-f/"
 readme = "README.md"
-categories = ["asynchronous"]
-keywords = ["language-server", "lsp", "tower"]
-exclude = ["FEATURES.md"]
+categories.workspace = true
+keywords.workspace = true
+exclude.workspace = true
 
 [features]
 default = ["runtime-tokio"]
